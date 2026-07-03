@@ -1,0 +1,3 @@
+## ESP-IDF Managed Component Dependencies — ESP32 (original) minimal
+## Stripped down for ESP32 DEVKIT V1 (no PSRAM, no display, no WS2812)
+dependencies: {}

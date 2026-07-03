@@ -1,0 +1,16 @@
+build/
+build/bootloader/
+build/config/
+build/esp-idf/
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+*.o
+*.a
+.DS_Store
+.vscode/settings.json
+.vscode/launch.json
+.claude-flow/
+release_bins/
